@@ -1,0 +1,28 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+.env
+.env.*
+venv/
+*.log
+.vscode/settings.json

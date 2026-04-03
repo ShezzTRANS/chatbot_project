@@ -1,0 +1,24 @@
+# Core API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Database
+sqlalchemy>=2.0.23
+psycopg2-binary>=2.9.9
+
+# AI + HTTP
+httpx>=0.25.2
+
+# Config
+python-dotenv>=1.0.0
+
+# Validation
+pydantic>=2.5.0
+
+# JWT Auth (Phase 2)
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+python-multipart>=0.0.6
+
+# Rate Limiting (Phase 3)
+slowapi>=0.1.9
